@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env*.local
+coverage/
+.nyc_output/
+*.log
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
